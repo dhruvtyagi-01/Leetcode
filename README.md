@@ -121,6 +121,7 @@ Collection of LeetCode questions
 | [4074-count-subarrays-with-majority-element-i](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4074-count-subarrays-with-majority-element-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4252-first-unique-even-element](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4252-first-unique-even-element) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -198,6 +199,7 @@ Collection of LeetCode questions
 | [2886-faulty-keyboard](https://github.com/dhruvtyagi-01/Leetcode/tree/master/2886-faulty-keyboard) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/dhruvtyagi-01/Leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](https://github.com/dhruvtyagi-01/Leetcode/tree/master/3625-stone-removal-game) |
+| [4212-toggle-light-bulbs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
@@ -238,6 +240,7 @@ Collection of LeetCode questions
 | [4074-count-subarrays-with-majority-element-i](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4074-count-subarrays-with-majority-element-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4252-first-unique-even-element](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4252-first-unique-even-element) |
 ## Sorting
 |  |
@@ -258,6 +261,7 @@ Collection of LeetCode questions
 | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dhruvtyagi-01/Leetcode/tree/master/3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3859-maximum-product-of-two-digits](https://github.com/dhruvtyagi-01/Leetcode/tree/master/3859-maximum-product-of-two-digits) |
 | [4107-find-missing-elements](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/dhruvtyagi-01/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Counting
 |  |
